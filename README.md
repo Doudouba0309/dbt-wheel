@@ -13,21 +13,22 @@ archived tarball, not to this checkout.
 
 No Git on the laptop? Use **Code → Download ZIP** on the GitHub page (or
 `https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.1.zip`),
-unzip it, and run the same hash check from the unzipped directory.
+unzip it, rename the folder to `dbt-wheelhouse`, and run the same hash check
+from that directory.
 
 macOS / Linux:
 
 ```bash
-git clone https://github.com/Doudouba0309/dbt-wheel.git
-cd dbt-wheel
+git clone https://github.com/Doudouba0309/dbt-wheel.git dbt-wheelhouse
+cd dbt-wheelhouse
 (cd wheelhouse && shasum -a 256 -c SHA256SUMS)   # Linux: sha256sum -c SHA256SUMS
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/Doudouba0309/dbt-wheel.git
-cd dbt-wheel
+git clone https://github.com/Doudouba0309/dbt-wheel.git dbt-wheelhouse
+cd dbt-wheelhouse
 Get-Content wheelhouse\SHA256SUMS | ForEach-Object {
   $h, $f = $_ -split '\s+', 2
   if ((Get-FileHash "wheelhouse\$f" -Algorithm SHA256).Hash.ToLower() -ne $h) {

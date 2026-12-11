@@ -21,8 +21,8 @@ Python 3.12.3, Linux `x86_64` and `aarch64`.
    `https://github.com/Doudouba0309/dbt-wheel.git`. Clone it on the laptop,
    verify `wheelhouse/SHA256SUMS`, then upload. No email size limits and Git
    verifies object integrity. No Git installed? Use **Code → Download ZIP** on
-   the repo page (or `.../archive/refs/tags/v1.13.1.zip`), unzip, then run the
-   same hash check. This skips sections 1–3 below.
+   the repo page (or `.../archive/refs/tags/v1.13.1.zip`), unzip and rename the
+   folder to `dbt-wheelhouse`, then run the same hash check. This skips sections 1–3 below.
 2. **Company OneDrive/SharePoint/Drive** — put the 123 MiB tarball there and
    download it on the laptop. One file, no splitting, no line-ending risk.
    Use this if Git is blocked but Drive is allowed.
@@ -37,8 +37,8 @@ PyPI/GitHub; that path recreates the wheelhouse without a 123 MiB email.
 ### Git clone route
 
 ```bash
-git clone https://github.com/Doudouba0309/dbt-wheel.git
-cd dbt-wheel
+git clone https://github.com/Doudouba0309/dbt-wheel.git dbt-wheelhouse
+cd dbt-wheelhouse
 (cd wheelhouse && shasum -a 256 -c SHA256SUMS)   # Linux: sha256sum -c SHA256SUMS
 ```
 
