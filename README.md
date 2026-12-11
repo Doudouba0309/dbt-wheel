@@ -5,6 +5,12 @@ Transfer mirror of a verified, hash-locked wheelhouse for
 **aarch64**, glibc 2.39 (`client.6.8`). It also works on the glibc 2.28
 serverless image.
 
+**Using a Databricks Git folder?** Follow
+[DEPLOY-FROM-GIT.md](DEPLOY-FROM-GIT.md): create a Git folder from this repo,
+run `deploy/setup_volume.py`, and point the job environment at the UC volume.
+No laptop, email or Databricks CLI is required. The clone/upload instructions
+below are the laptop fallback.
+
 The wheel files are the authoritative content; `wheelhouse/SHA256SUMS` is the
 integrity check. The canonical tarball hash in `BUNDLE-INFO.json` refers to the
 archived tarball, not to this checkout.
@@ -12,7 +18,7 @@ archived tarball, not to this checkout.
 ## Clone and verify
 
 No Git on the laptop? Use **Code → Download ZIP** on the GitHub page (or
-`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.1.zip`),
+`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.2.zip`),
 unzip it, rename the folder to `dbt-wheelhouse`, and run the same hash check
 from that directory.
 
@@ -41,7 +47,9 @@ You should see 45 `OK` lines. Do not upload if any line fails.
 
 ## Upload and configure
 
-The end-to-end runbook is [DEPLOY-GUIDE.md](DEPLOY-GUIDE.md). The short version:
+The Databricks-native runbook is
+[DEPLOY-FROM-GIT.md](DEPLOY-FROM-GIT.md). The laptop fallback is
+[DEPLOY-GUIDE.md](DEPLOY-GUIDE.md). The short version of the fallback:
 
 ```bash
 VOL="/Volumes/<catalog>/<schema>/<volume>/dbt/1.13.1/py312"
@@ -88,7 +96,9 @@ Then:
 | `preflight_volume.py` | checks the uploaded volume before the job |
 | `probe_runtime.py` | checks the installed environment |
 | `bootstrap_wheelhouse.py` + `wheel-manifest.json` | optional laptop downloader |
-| `HANDOFF.md`, `DEPLOY-GUIDE.md` | full documentation |
+| `deploy/setup_volume.py` | Git-folder → UC volume setup notebook |
+| `deploy/copy_wheelhouse.py` | stdlib copy/verify implementation |
+| `HANDOFF.md`, `DEPLOY-GUIDE.md`, `DEPLOY-FROM-GIT.md` | full documentation |
 
 ## Notes
 

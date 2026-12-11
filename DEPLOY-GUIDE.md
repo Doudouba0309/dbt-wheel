@@ -1,7 +1,8 @@
-# dbt 1.13.1 wheelhouse — email → laptop → UC volume → job
+# dbt 1.13.1 wheelhouse — laptop/email fallback (UC volume → job)
 
-This is the practical runbook for moving the verified bundle from the Mac that
-built it to a company laptop by email, then into a Databricks job environment.
+> **Using a Databricks Git folder?** Stop here and follow
+> [DEPLOY-FROM-GIT.md](DEPLOY-FROM-GIT.md). This guide is the laptop/email
+> fallback for environments where Git folders or GitHub access are unavailable.
 
 **Target:** Databricks Runtime `client.6.8` (Ubuntu 24.04, glibc 2.39),
 Python 3.12.3, Linux `x86_64` and `aarch64`.
