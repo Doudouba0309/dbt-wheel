@@ -11,6 +11,10 @@ archived tarball, not to this checkout.
 
 ## Clone and verify
 
+No Git on the laptop? Use **Code → Download ZIP** on the GitHub page (or
+`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.1.zip`),
+unzip it, and run the same hash check from the unzipped directory.
+
 macOS / Linux:
 
 ```bash
