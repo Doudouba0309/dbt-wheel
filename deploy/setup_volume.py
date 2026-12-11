@@ -28,6 +28,8 @@ if repo_widget:
     repo_root = Path(repo_widget)
 else:
     notebook_path = dbutils.notebook.getContext().notebookPath
+    if not notebook_path.startswith("/"):
+        notebook_path = "/" + notebook_path
     absolute = notebook_path if notebook_path.startswith("/Workspace") else "/Workspace" + notebook_path
     # .../dbt-wheelhouse/deploy/setup_volume -> .../dbt-wheelhouse
     repo_root = Path(absolute).parent.parent

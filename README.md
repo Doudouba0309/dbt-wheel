@@ -18,7 +18,7 @@ archived tarball, not to this checkout.
 ## Clone and verify
 
 No Git on the laptop? Use **Code → Download ZIP** on the GitHub page (or
-`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.2.zip`),
+`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.3.zip`),
 unzip it, rename the folder to `dbt-wheelhouse`, and run the same hash check
 from that directory.
 

@@ -25,7 +25,7 @@ does not install anything on the cluster.
 24.04, glibc 2.39, Python 3.12.3, x86_64 and aarch64.
 
 **Repository:** <https://github.com/Doudouba0309/dbt-wheel> — branch `main`, tag
-`v1.13.2` (the tag contains this runbook and the setup notebook).
+`v1.13.3` (the tag contains this runbook and the setup notebook).
 
 ---
 
@@ -58,7 +58,7 @@ preview files over 10 MB, but the setup notebook can read them normally.
    ```
 
 3. Folder name: `dbt-wheelhouse`.
-4. Branch: `main` (or select tag `v1.13.2` if your Git folder UI offers tags).
+4. Branch: `main` (or select tag `v1.13.3` if your Git folder UI offers tags).
 5. Create the folder and wait for the clone. The repo is public, so no Git
    credentials are needed.
 
