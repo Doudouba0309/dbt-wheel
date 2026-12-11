@@ -115,8 +115,11 @@ job is using.
 ## Step 3 — Run the setup notebook
 
 1. Open `deploy/setup_volume.py` from the Git folder.
-2. Attach it to a serverless or classic cluster that can read `/Workspace` and
-   write `/Volumes` (the same environment version as the job is fine).
+2. Attach it to a **client.6.8 / environment version 6** serverless or classic
+   cluster that can read `/Workspace` and write `/Volumes`. The setup notebook
+   runs the full preflight, which checks Python 3.12, glibc 2.39 and every
+   baseline package; an older cluster will fail those checks even though the
+   file copy itself would work.
 3. Set the widget:
 
    ```text
