@@ -16,7 +16,7 @@ macOS / Linux:
 ```bash
 git clone https://github.com/Doudouba0309/dbt-wheel.git
 cd dbt-wheel
-sha256sum -c wheelhouse/SHA256SUMS
+(cd wheelhouse && shasum -a 256 -c SHA256SUMS)   # Linux: sha256sum -c SHA256SUMS
 ```
 
 Windows PowerShell:

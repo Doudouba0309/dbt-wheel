@@ -37,7 +37,7 @@ PyPI/GitHub; that path recreates the wheelhouse without a 123 MiB email.
 ```bash
 git clone https://github.com/Doudouba0309/dbt-wheel.git
 cd dbt-wheel
-sha256sum -c wheelhouse/SHA256SUMS
+(cd wheelhouse && shasum -a 256 -c SHA256SUMS)   # Linux: sha256sum -c SHA256SUMS
 ```
 
 On Windows PowerShell use the same clone and verify with:
@@ -215,7 +215,7 @@ tarball and extract only one file.
 macOS / Linux:
 
 ```bash
-shasum -a 256 -c wheelhouse/SHA256SUMS
+(cd wheelhouse && shasum -a 256 -c SHA256SUMS)
 ls wheelhouse/*.whl | wc -l        # must be 45
 ```
 
