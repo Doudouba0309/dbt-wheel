@@ -1,0 +1,407 @@
+[
+  {
+    "filename": "agate-1.9.1-py2.py3-none-any.whl",
+    "sha256": "1cf329510b3dde07c4ad1740b7587c9c679abc3dcd92bb1107eabc10c2e03c50",
+    "size": 95085,
+    "url": "https://files.pythonhosted.org/packages/d1/53/89b197cb472a3175d73384761a3413fd58e6b65a794c1102d148b8de87bd/agate-1.9.1-py2.py3-none-any.whl",
+    "source": "pypi",
+    "package": "agate",
+    "version": "1.9.1"
+  },
+  {
+    "filename": "certifi-2026.11.20-py3-none-any.whl",
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "size": 127913,
+    "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "source": "pypi",
+    "package": "certifi",
+    "version": "2026.11.20"
+  },
+  {
+    "filename": "click-8.5.1-py3-none-any.whl",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "size": 126163,
+    "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+    "source": "pypi",
+    "package": "click",
+    "version": "8.5.1"
+  },
+  {
+    "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "size": 25335,
+    "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "source": "pypi",
+    "package": "colorama",
+    "version": "0.4.6"
+  },
+  {
+    "filename": "daff-1.4.2-py3-none-any.whl",
+    "sha256": "88981a21d065e4378b5c4bd40b975dbfdea9b7ff540071f3bb5e20cc8b3590b5",
+    "size": 144922,
+    "url": "https://files.pythonhosted.org/packages/29/fe/d54a874e8d7b88bc03c459f63a993305db50039b734fab751a0466dabfc1/daff-1.4.2-py3-none-any.whl",
+    "source": "pypi",
+    "package": "daff",
+    "version": "1.4.2"
+  },
+  {
+    "filename": "databricks_sql_connector-4.9.0-py3-none-any.whl",
+    "sha256": "3b96fe42a392150ef62e1c5b27c678a1f4c200a061f2cf7a13380b411a457425",
+    "size": 273228,
+    "url": "https://files.pythonhosted.org/packages/0a/87/3df7d5b18600adfd331d308e69de8f9676039e618e2dfc8da715eaf08e24/databricks_sql_connector-4.9.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "databricks-sql-connector",
+    "version": "4.9.0"
+  },
+  {
+    "filename": "dbt_adapters-1.24.6-py3-none-any.whl",
+    "sha256": "5cee7c1020e52ea4823f40e9ec4f848f67709ec61c4b11298f4146a3173156b5",
+    "size": 177539,
+    "url": "https://files.pythonhosted.org/packages/70/9f/c2e6869219e71d6029ba78a805d7f561b758e5a5d802cf04a34a2a9e4a85/dbt_adapters-1.24.6-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-adapters",
+    "version": "1.24.6"
+  },
+  {
+    "filename": "dbt_common-1.38.0-py3-none-any.whl",
+    "sha256": "1646e5384a8e317fa63890e60e41ca50dd4c5a89e02ad9a141c184d4b672b696",
+    "size": 88460,
+    "url": "https://files.pythonhosted.org/packages/cb/d9/11763d94eb3257c11463781c18aef3e9613829b9f0e55609a494e596f574/dbt_common-1.38.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-common",
+    "version": "1.38.0"
+  },
+  {
+    "filename": "dbt_core-1.12.7-py3-none-any.whl",
+    "sha256": "9e83a113858310b09bc3af336f1cf1afe2f49c115d86a46f89473ab0e81b9c01",
+    "size": 1141444,
+    "url": "https://files.pythonhosted.org/packages/c7/5f/2ceb60ea344a8ac40e99a97fbaeac673c9c2add926a02541969bd415595a/dbt_core-1.12.7-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-core",
+    "version": "1.12.7"
+  },
+  {
+    "filename": "dbt_core_experimental_parser-2.0.15-py3-none-manylinux_2_28_aarch64.whl",
+    "sha256": "465c2d50b949bcad826b344f3111338c2b3df63e8d510098104a5542ce9afa6f",
+    "size": 51574709,
+    "url": "https://github.com/dbt-labs/dbt/releases/download/v2.0.15/dbt_core_experimental_parser-2.0.15-py3-none-manylinux_2_28_aarch64.whl",
+    "source": "github:dbt-labs/dbt@v2.0.15",
+    "package": "dbt-core-experimental-parser",
+    "version": "2.0.15"
+  },
+  {
+    "filename": "dbt_core_experimental_parser-2.0.15-py3-none-manylinux_2_28_x86_64.whl",
+    "sha256": "7a97a11b2c927e69daa7e563f3d60bf2336555c76e7f8fa95c9306ab8a1dae19",
+    "size": 56325267,
+    "url": "https://github.com/dbt-labs/dbt/releases/download/v2.0.15/dbt_core_experimental_parser-2.0.15-py3-none-manylinux_2_28_x86_64.whl",
+    "source": "github:dbt-labs/dbt@v2.0.15",
+    "package": "dbt-core-experimental-parser",
+    "version": "2.0.15"
+  },
+  {
+    "filename": "dbt_databricks-1.13.1-py3-none-any.whl",
+    "sha256": "70630eab576771925bd95be8364f2db938392210a7db1d533bdcd41b7d837f24",
+    "size": 209146,
+    "url": "https://files.pythonhosted.org/packages/11/ec/8e97e9bc62954519aee634cd52c860737f25424cf7eabc098f4f4ab7eeb1/dbt_databricks-1.13.1-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-databricks",
+    "version": "1.13.1"
+  },
+  {
+    "filename": "dbt_extractor-0.6.0-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "sha256": "af451633390ac19669d3bde6c79822e657d32f5d903b3388bb00d56333fd52d5",
+    "size": 435109,
+    "url": "https://files.pythonhosted.org/packages/c9/2a/e14c13b9a437780c5712525ce537915b531bba45481fc7102deb4492ff83/dbt_extractor-0.6.0-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "source": "pypi",
+    "package": "dbt-extractor",
+    "version": "0.6.0"
+  },
+  {
+    "filename": "dbt_extractor-0.6.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "aecfa43f7e6f139e76d47e4e1d7b189655ae19a8cf697686230bacb89a94ae74",
+    "size": 442739,
+    "url": "https://files.pythonhosted.org/packages/df/5e/fad01e18d68ffd09c0f39cdedeed8fcaaea74a8b46d1a944472b5f95b72b/dbt_extractor-0.6.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "source": "pypi",
+    "package": "dbt-extractor",
+    "version": "0.6.0"
+  },
+  {
+    "filename": "dbt_protos-1.0.615-py3-none-any.whl",
+    "sha256": "86a2237841b2b4b1f282d0dec6919ae6540544318cfd2d63239c961d49d0f195",
+    "size": 303036,
+    "url": "https://files.pythonhosted.org/packages/36/3c/8744fb10e0a943c5805ddc9372d9a3ad706439d6e8be09b6a95e2ff754db/dbt_protos-1.0.615-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-protos",
+    "version": "1.0.615"
+  },
+  {
+    "filename": "dbt_spark-1.10.3-py3-none-any.whl",
+    "sha256": "1906f4cb507c931c4988ea6074603769da7466788b53483546e3abf6eabbf04d",
+    "size": 51487,
+    "url": "https://files.pythonhosted.org/packages/e5/ca/871022f6b4ccdefb0ee89e69c90bb4340b54bf119a930099a0f8b690c548/dbt_spark-1.10.3-py3-none-any.whl",
+    "source": "pypi",
+    "package": "dbt-spark",
+    "version": "1.10.3"
+  },
+  {
+    "filename": "deepdiff-8.6.2-py3-none-any.whl",
+    "sha256": "4d22034a866c3928303a9332c279362f714192d9305bac17c498720d095fd1b4",
+    "size": 91979,
+    "url": "https://files.pythonhosted.org/packages/2b/5f/c52bd1255db763d0cdcb7084d2e90c42119cb229302c56bdf1d0aa78abd2/deepdiff-8.6.2-py3-none-any.whl",
+    "source": "pypi",
+    "package": "deepdiff",
+    "version": "8.6.2"
+  },
+  {
+    "filename": "et_xmlfile-2.0.0-py3-none-any.whl",
+    "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+    "size": 18059,
+    "url": "https://files.pythonhosted.org/packages/c1/8b/5fe2cc11fee489817272089c4203e679c63b570a5aaeb18d852ae3cbba6a/et_xmlfile-2.0.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "et-xmlfile",
+    "version": "2.0.0"
+  },
+  {
+    "filename": "leather-0.4.1-py3-none-any.whl",
+    "sha256": "ec61cba1ca3ccb96ed90e38b116fc58757d97d352171006b3288c47ce3fbd183",
+    "size": 30340,
+    "url": "https://files.pythonhosted.org/packages/1a/d4/c4dcb02ed11f8884e169b3350fc40aa4c08edf8bed77a8f0f267542e6452/leather-0.4.1-py3-none-any.whl",
+    "source": "pypi",
+    "package": "leather",
+    "version": "0.4.1"
+  },
+  {
+    "filename": "lz4-4.4.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "sha256": "2c3ea562c3af274264444819ae9b14dbbf1ab070aff214a05e97db6896c7597e",
+    "size": 1279546,
+    "url": "https://files.pythonhosted.org/packages/90/1c/b1d8e3741e9fc89ed3b5f7ef5f22586c07ed6bb04e8343c2e98f0fa7ff04/lz4-4.4.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "source": "pypi",
+    "package": "lz4",
+    "version": "4.4.5"
+  },
+  {
+    "filename": "lz4-4.4.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "24092635f47538b392c4eaeff14c7270d2c8e806bf4be2a6446a378591c5e69e",
+    "size": 1368249,
+    "url": "https://files.pythonhosted.org/packages/55/d9/e3867222474f6c1b76e89f3bd914595af69f55bf2c1866e984c548afdc15/lz4-4.4.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "source": "pypi",
+    "package": "lz4",
+    "version": "4.4.5"
+  },
+  {
+    "filename": "mashumaro-3.17-py3-none-any.whl",
+    "sha256": "3964e2c804f62de9e4c58fb985de71dcd716f9507cc18374b1bd5c4f1a1b879b",
+    "size": 94198,
+    "url": "https://files.pythonhosted.org/packages/f8/2d/edc147aa1dce9e0e377687d453e62fdfcbccc08cd35d0b7413e3485c4b92/mashumaro-3.17-py3-none-any.whl",
+    "source": "pypi",
+    "package": "mashumaro",
+    "version": "3.17"
+  },
+  {
+    "filename": "metricflow-0.214.0-py3-none-any.whl",
+    "sha256": "d5d33ef49a0d0d7dbc8ad9529bad7105849e2579168b77d9a73e641bd7a26833",
+    "size": 1016528,
+    "url": "https://files.pythonhosted.org/packages/23/65/cd4aa5d727c59609890e7548b8ac89b0cfde03228c14e7a1b42d5227c425/metricflow-0.214.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "metricflow",
+    "version": "0.214.0"
+  },
+  {
+    "filename": "more_itertools-10.8.0-py3-none-any.whl",
+    "sha256": "52d4362373dcf7c52546bc4af9a86ee7c4579df9a8dc268be0a2f949d376cc9b",
+    "size": 69667,
+    "url": "https://files.pythonhosted.org/packages/a4/8e/469e5a4a2f5855992e425f3cb33804cc07bf18d48f2db061aec61ce50270/more_itertools-10.8.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "more-itertools",
+    "version": "10.8.0"
+  },
+  {
+    "filename": "msgpack-1.2.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "sha256": "9ca1e78106675f2aed07dc37b842ce19be70010ab22c5c5c04688f0840d48539",
+    "size": 461057,
+    "url": "https://files.pythonhosted.org/packages/cf/8e/272a384f2a001cfced1baab0a8abdd912d6281432670f4609d1aab718d7b/msgpack-1.2.4-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl",
+    "source": "pypi",
+    "package": "msgpack",
+    "version": "1.2.4"
+  },
+  {
+    "filename": "msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "c4d5bbdbea8f5669b3a734d6c226772804fb120848f99cbe63a0ddee63b049c9",
+    "size": 475652,
+    "url": "https://files.pythonhosted.org/packages/1e/d9/f59bd841fc2fd2b74dc50ce85860a6a25f58e588dd48946aeaf2862cf990/msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "source": "pypi",
+    "package": "msgpack",
+    "version": "1.2.4"
+  },
+  {
+    "filename": "networkx-3.7-py3-none-any.whl",
+    "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+    "size": 2142205,
+    "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+    "source": "pypi",
+    "package": "networkx",
+    "version": "3.7"
+  },
+  {
+    "filename": "openpyxl-3.1.5-py2.py3-none-any.whl",
+    "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+    "size": 250910,
+    "url": "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl",
+    "source": "pypi",
+    "package": "openpyxl",
+    "version": "3.1.5"
+  },
+  {
+    "filename": "orderly_set-5.5.0-py3-none-any.whl",
+    "sha256": "46f0b801948e98f427b412fcabb831677194c05c3b699b80de260374baa0b1e7",
+    "size": 13068,
+    "url": "https://files.pythonhosted.org/packages/12/27/fb8d7338b4d551900fa3e580acbe7a0cf655d940e164cb5c00ec31961094/orderly_set-5.5.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "orderly-set",
+    "version": "5.5.0"
+  },
+  {
+    "filename": "parsedatetime-2.6-py3-none-any.whl",
+    "sha256": "cb96edd7016872f58479e35879294258c71437195760746faffedb692aef000b",
+    "size": 42548,
+    "url": "https://files.pythonhosted.org/packages/9d/a4/3dd804926a42537bf69fb3ebb9fd72a50ba84f807d95df5ae016606c976c/parsedatetime-2.6-py3-none-any.whl",
+    "source": "pypi",
+    "package": "parsedatetime",
+    "version": "2.6"
+  },
+  {
+    "filename": "pybreaker-1.4.1-py3-none-any.whl",
+    "sha256": "b4dab4a05195b7f2a64a6c1a6c4ba7a96534ef56ea7210e6bcb59f28897160e0",
+    "size": 12915,
+    "url": "https://files.pythonhosted.org/packages/44/75/e64d3d40a741e2be21d69154f4e5c43a66f0c603c5ef11f49e01429a5932/pybreaker-1.4.1-py3-none-any.whl",
+    "source": "pypi",
+    "package": "pybreaker",
+    "version": "1.4.1"
+  },
+  {
+    "filename": "pydantic-2.12.5-py3-none-any.whl",
+    "sha256": "e561593fccf61e8a20fc46dfc2dfe075b8be7d0188df33f221ad1f0139180f9d",
+    "size": 463580,
+    "url": "https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl",
+    "source": "pypi",
+    "package": "pydantic",
+    "version": "2.12.5"
+  },
+  {
+    "filename": "pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "sha256": "e96cea19e34778f8d59fe40775a7a574d95816eb150850a85a7a4c8f4b94ac69",
+    "size": 1919200,
+    "url": "https://files.pythonhosted.org/packages/68/b8/a01b53cb0e59139fbc9e4fda3e9724ede8de279097179be4ff31f1abb65a/pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+    "source": "pypi",
+    "package": "pydantic-core",
+    "version": "2.41.5"
+  },
+  {
+    "filename": "pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "eceb81a8d74f9267ef4081e246ffd6d129da5d87e37a77c9bde550cb04870c1c",
+    "size": 2075366,
+    "url": "https://files.pythonhosted.org/packages/0d/76/941cc9f73529988688a665a5c0ecff1112b3d95ab48f81db5f7606f522d3/pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "source": "pypi",
+    "package": "pydantic-core",
+    "version": "2.41.5"
+  },
+  {
+    "filename": "python_slugify-9.2.1-py3-none-any.whl",
+    "sha256": "e8632a79ae1acda22ce0fc0d57e996dcd996fcb8fab6e4bfdf94c60ad7bfa0d8",
+    "size": 17558,
+    "url": "https://files.pythonhosted.org/packages/97/c1/0ccb7dcc3c1101c9b08fff8b82997010dc1a7356755092e7e5142079adfe/python_slugify-9.2.1-py3-none-any.whl",
+    "source": "pypi",
+    "package": "python-slugify",
+    "version": "9.2.1"
+  },
+  {
+    "filename": "pytimeparse-1.1.10-py3-none-any.whl",
+    "sha256": "a9f9117a02eaa32efd268e70af29bc3ec1e84f473d3edef6d9809b36793b1c5d",
+    "size": 10661,
+    "url": "https://files.pythonhosted.org/packages/b1/e4/507b557e0f2a8dcddb14bb951bcf2ac04afc229e73c7256ccbc3a930ca58/pytimeparse-1.1.10-py3-none-any.whl",
+    "source": "pypi",
+    "package": "pytimeparse",
+    "version": "1.1.10"
+  },
+  {
+    "filename": "rapidfuzz-3.14.7-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl",
+    "sha256": "79ce2d95c03af7b7eb188451d24d63ec808c667813ee02c1ae51fba1e17a05b9",
+    "size": 1389402,
+    "url": "https://files.pythonhosted.org/packages/ef/ab/f4ce5e8dc4ad5f19ec51ea0166ccab71178fc1d809d5815ff8e84d27759d/rapidfuzz-3.14.7-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl",
+    "source": "pypi",
+    "package": "rapidfuzz",
+    "version": "3.14.7"
+  },
+  {
+    "filename": "rapidfuzz-3.14.7-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "0dab0fd94a80613a9f3f5425e1f3dd4e0227c95deba776d64c1d4a7ac749bd45",
+    "size": 3177681,
+    "url": "https://files.pythonhosted.org/packages/78/b2/7e8dcdf050fbb4eae98c23a81a84b28558be137d33af30b4057bdca3c7ff/rapidfuzz-3.14.7-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "source": "pypi",
+    "package": "rapidfuzz",
+    "version": "3.14.7"
+  },
+  {
+    "filename": "snowplow_tracker-1.1.0-py3-none-any.whl",
+    "sha256": "24ea32ddac9cca547421bf9ab162f5f33c00711c6ef118ad5f78093cee962224",
+    "size": 44128,
+    "url": "https://files.pythonhosted.org/packages/78/10/1c76269cbf2d6e127f4415044d9ddb0295858230678bbf4bfba905593c82/snowplow_tracker-1.1.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "snowplow-tracker",
+    "version": "1.1.0"
+  },
+  {
+    "filename": "sqlglot-30.40.0-py3-none-any.whl",
+    "sha256": "508b8a662e360206b1c5559fba2576f081603a54248db888b623f4d8f89b5617",
+    "size": 878426,
+    "url": "https://files.pythonhosted.org/packages/50/d7/085597b003ca97e84a0471606de5238fbf1e29550f17dcac80aec693367f/sqlglot-30.40.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "sqlglot",
+    "version": "30.40.0"
+  },
+  {
+    "filename": "sqlparams-6.2.0-py3-none-any.whl",
+    "sha256": "63b32ed9051bdc52e7e8b38bc4f78aed51796cdd9135e730f4c6a7db1048dedf",
+    "size": 17629,
+    "url": "https://files.pythonhosted.org/packages/97/e2/f1355629bb1eeb274babc947e2ba4e2e49250e934c86adcce3e54943bc8a/sqlparams-6.2.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "sqlparams",
+    "version": "6.2.0"
+  },
+  {
+    "filename": "tabulate-0.10.0-py3-none-any.whl",
+    "sha256": "f0b0622e567335c8fabaaa659f1b33bcb6ddfe2e496071b743aa113f8774f2d3",
+    "size": 39814,
+    "url": "https://files.pythonhosted.org/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl",
+    "source": "pypi",
+    "package": "tabulate",
+    "version": "0.10.0"
+  },
+  {
+    "filename": "text_unidecode-1.3-py2.py3-none-any.whl",
+    "sha256": "1311f10e8b895935241623731c2ba64f4c455287888b18189350b67134a822e8",
+    "size": 78154,
+    "url": "https://files.pythonhosted.org/packages/a6/a5/c0b6468d3824fe3fde30dbb5e1f687b291608f9473681bbf7dabbf5a87d7/text_unidecode-1.3-py2.py3-none-any.whl",
+    "source": "pypi",
+    "package": "text-unidecode",
+    "version": "1.3"
+  },
+  {
+    "filename": "thrift-0.25.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "sha256": "4ba6f27475c453df37cdf5f57b5937cf175d166d2a10dc5273d2a47d22c4329d",
+    "size": 549948,
+    "url": "https://files.pythonhosted.org/packages/eb/0a/073073b091f8d9e70152f2031c89fa9fbebc8719491d35c4569f3584f08d/thrift-0.25.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+    "source": "pypi",
+    "package": "thrift",
+    "version": "0.25.0"
+  },
+  {
+    "filename": "thrift-0.25.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "436b8d1ad069a90b18ca1d745f2a2fc9b70329317ba77eb67ff28e82de186930",
+    "size": 560387,
+    "url": "https://files.pythonhosted.org/packages/0b/0e/108ef1a9e4e7e24979196ecb53b40ed3bd44034da0eccf69677984508d09/thrift-0.25.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "source": "pypi",
+    "package": "thrift",
+    "version": "0.25.0"
+  }
+]

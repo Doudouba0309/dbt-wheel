@@ -1,0 +1,14 @@
+{
+  "root_package": "dbt-databricks==1.13.1",
+  "target": "Databricks Runtime client.6.8 / Ubuntu 24.04 / glibc 2.39 / Python 3.12.3",
+  "architectures": [
+    "x86_64",
+    "aarch64"
+  ],
+  "packages": 38,
+  "wheel_files": 45,
+  "wheelhouse_bytes": 130130437,
+  "canonical_tarball": "dbt-1.13.1-cp312-manylinux_2_28-wheelhouse.tar.gz",
+  "canonical_tarball_sha256": "35581ca117a59283df0055ea637255dc6096ae1898b95b7da37cf596c21120a3",
+  "note": "The canonical tarball hash covers the archived tarball; wheelhouse/SHA256SUMS is authoritative for this Git checkout."
+}

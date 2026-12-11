@@ -1,0 +1,44 @@
+# Packages expected to be supplied by the Databricks runtime image (NOT bundled).
+# Source: reference handoff "3. Baseline (Already Satisfied by Serverless)".
+# Confirm on client.6.8 with tools/probe_runtime.py before deployment.
+annotated-types==0.7.0
+attrs==25.4.0
+babel==2.16.0
+cffi==2.0.0
+charset-normalizer==3.4.4
+cryptography==41.0.7
+databricks-sdk==0.122.0
+google-auth==2.53.0
+idna==3.11
+importlib-metadata==8.7.0
+isodate==0.7.2
+jinja2==3.1.6
+jsonschema==4.25.0
+jsonschema-specifications==2025.9.1
+markupsafe==3.0.2
+numpy==2.3.4
+oauthlib==3.2.2
+opentelemetry-api==1.42.1
+packaging==24.0
+pandas==2.3.3
+pathspec==0.12.1
+protobuf==6.33.5
+pyarrow==21.0.0
+pyasn1==0.6.1
+pyasn1-modules==0.4.2
+pycparser==2.23
+pyjwt==2.7.0
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.2
+pytz==2026.5
+pyyaml==6.0.1
+referencing==0.37.0
+requests==2.32.5
+rpds-py==0.28.0
+six==1.16.0
+sqlparse==0.5.5
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+tzdata==2026.5
+urllib3==2.5.0
+zipp==3.23.0

@@ -1,0 +1,4 @@
+.DS_Store
+requirements-offline.txt
+__pycache__/
+*.pyc

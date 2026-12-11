@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "target": {
+    "runtime": "Databricks Runtime client.6.8",
+    "runtime_os": "Ubuntu 24.04, glibc 2.39",
+    "python_version": "3.12.3",
+    "python_tag": "cp312",
+    "abi": "cp312",
+    "glibc": [
+      2,
+      39
+    ],
+    "max_wheel_glibc": [
+      2,
+      28
+    ],
+    "platforms": [
+      "x86_64",
+      "aarch64"
+    ],
+    "download_platform_tags": {
+      "x86_64": [
+        "manylinux_2_28_x86_64",
+        "manylinux_2_27_x86_64",
+        "manylinux_2_17_x86_64",
+        "manylinux2014_x86_64",
+        "manylinux_2_12_x86_64",
+        "manylinux2010_x86_64",
+        "manylinux_2_5_x86_64",
+        "manylinux1_x86_64"
+      ],
+      "aarch64": [
+        "manylinux_2_28_aarch64",
+        "manylinux_2_27_aarch64",
+        "manylinux_2_26_aarch64",
+        "manylinux_2_17_aarch64",
+        "manylinux2014_aarch64"
+      ]
+    },
+    "root_package": {
+      "name": "dbt-databricks",
+      "version": "1.13.1"
+    },
+    "note": "All selected wheels must require glibc <= 2.28, so the same bundle also runs on the glibc 2.28 serverless image."
+  },
+  "bundled": {
+    "agate": "1.9.1",
+    "certifi": "2026.11.20",
+    "click": "8.5.1",
+    "colorama": "0.4.6",
+    "daff": "1.4.2",
+    "databricks-sql-connector": "4.9.0",
+    "dbt-adapters": "1.24.6",
+    "dbt-common": "1.38.0",
+    "dbt-core": "1.12.7",
+    "dbt-core-experimental-parser": "2.0.15",
+    "dbt-databricks": "1.13.1",
+    "dbt-extractor": "0.6.0",
+    "dbt-protos": "1.0.615",
+    "dbt-spark": "1.10.3",
+    "deepdiff": "8.6.2",
+    "et-xmlfile": "2.0.0",
+    "leather": "0.4.1",
+    "lz4": "4.4.5",
+    "mashumaro": "3.17",
+    "metricflow": "0.214.0",
+    "more-itertools": "10.8.0",
+    "msgpack": "1.2.4",
+    "networkx": "3.7",
+    "openpyxl": "3.1.5",
+    "orderly-set": "5.5.0",
+    "parsedatetime": "2.6",
+    "pybreaker": "1.4.1",
+    "pydantic": "2.12.5",
+    "pydantic-core": "2.41.5",
+    "python-slugify": "9.2.1",
+    "pytimeparse": "1.1.10",
+    "rapidfuzz": "3.14.7",
+    "snowplow-tracker": "1.1.0",
+    "sqlglot": "30.40.0",
+    "sqlparams": "6.2.0",
+    "tabulate": "0.10.0",
+    "text-unidecode": "1.3",
+    "thrift": "0.25.0"
+  },
+  "baseline_reference": {
+    "annotated-types": "0.7.0",
+    "attrs": "25.4.0",
+    "babel": "2.16.0",
+    "cffi": "2.0.0",
+    "charset-normalizer": "3.4.4",
+    "cryptography": "41.0.7",
+    "databricks-sdk": "0.122.0",
+    "google-auth": "2.53.0",
+    "idna": "3.11",
+    "importlib-metadata": "8.7.0",
+    "isodate": "0.7.2",
+    "jinja2": "3.1.6",
+    "jsonschema": "4.25.0",
+    "jsonschema-specifications": "2025.9.1",
+    "markupsafe": "3.0.2",
+    "numpy": "2.3.4",
+    "oauthlib": "3.2.2",
+    "opentelemetry-api": "1.42.1",
+    "packaging": "24.0",
+    "pandas": "2.3.3",
+    "pathspec": "0.12.1",
+    "protobuf": "6.33.5",
+    "pyarrow": "21.0.0",
+    "pyasn1": "0.6.1",
+    "pyasn1-modules": "0.4.2",
+    "pycparser": "2.23",
+    "pyjwt": "2.7.0",
+    "python-dateutil": "2.9.0.post0",
+    "python-dotenv": "1.2.2",
+    "pytz": "2026.5",
+    "pyyaml": "6.0.1",
+    "referencing": "0.37.0",
+    "requests": "2.32.5",
+    "rpds-py": "0.28.0",
+    "six": "1.16.0",
+    "sqlparse": "0.5.5",
+    "typing-extensions": "4.15.0",
+    "typing-inspection": "0.4.2",
+    "tzdata": "2026.5",
+    "urllib3": "2.5.0",
+    "zipp": "3.23.0"
+  },
+  "requirements": [
+    {
+      "parent": "agate",
+      "child": "babel",
+      "specifier": ">=2.0"
+    },
+    {
+      "parent": "agate",
+      "child": "isodate",
+      "specifier": ">=0.5.4"
+    },
+    {
+      "parent": "agate",
+      "child": "leather",
+      "specifier": ">=0.3.2"
+    },
+    {
+      "parent": "agate",
+      "child": "parsedatetime",
+      "specifier": "!=2.5,>=2.1"
+    },
+    {
+      "parent": "agate",
+      "child": "python-slugify",
+      "specifier": ">=1.2.1"
+    },
+    {
+      "parent": "agate",
+      "child": "pytimeparse",
+      "specifier": ">=1.1.5"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "lz4",
+      "specifier": "<5.0.0,>=4.0.2"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "oauthlib",
+      "specifier": "<5.0.0,>=3.1.0"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "openpyxl",
+      "specifier": "<4.0.0,>=3.0.10"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "pandas",
+      "specifier": "<4.0.0,>=1.2.5"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "pyarrow",
+      "specifier": ">=14.0.1"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "pybreaker",
+      "specifier": "<2.0.0,>=1.0.0"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "pyjwt",
+      "specifier": "<3.0.0,>=2.0.0"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "python-dateutil",
+      "specifier": "<3.0.0,>=2.8.0"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "requests",
+      "specifier": "<3.0.0,>=2.18.1"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "thrift",
+      "specifier": "<0.26.0,>=0.24.0"
+    },
+    {
+      "parent": "databricks-sql-connector",
+      "child": "urllib3",
+      "specifier": ">=1.26"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "agate",
+      "specifier": "<2.0,>=1.0"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "dbt-common",
+      "specifier": "<2.0,>=1.36"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "dbt-protos",
+      "specifier": "<2.0,>=1.0.291"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "mashumaro",
+      "specifier": "<3.18,>=3.9"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "protobuf",
+      "specifier": "<7.0,>=6.0"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "pytz",
+      "specifier": ">=2015.7"
+    },
+    {
+      "parent": "dbt-adapters",
+      "child": "typing-extensions",
+      "specifier": "<5.0,>=4.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "agate",
+      "specifier": "<1.10,>=1.7.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "colorama",
+      "specifier": "<0.5,>=0.3.9"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "dbt-protos",
+      "specifier": "<2.0.0,>=1.0.410"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "deepdiff",
+      "specifier": "<9.0,>=7.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "isodate",
+      "specifier": "<0.8,>=0.6"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "jinja2",
+      "specifier": "<4,>=3.1.3"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "jsonschema",
+      "specifier": "<5.0,>=4.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "mashumaro",
+      "specifier": "<4.0,>=3.9"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "pathspec",
+      "specifier": "<1.1,>=0.9"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "protobuf",
+      "specifier": "<7.0,>=6.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "python-dateutil",
+      "specifier": "<3.0,>=2.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "requests",
+      "specifier": "<3.0.0"
+    },
+    {
+      "parent": "dbt-common",
+      "child": "typing-extensions",
+      "specifier": "<5.0,>=4.4"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "agate",
+      "specifier": "<1.15,>=1.7.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "click",
+      "specifier": "<9.0,>=8.3.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "daff",
+      "specifier": ">=1.3.46"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "dbt-adapters",
+      "specifier": "<2.0,>=1.24.5"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "dbt-common",
+      "specifier": "<2.0,>=1.37.5"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "dbt-core-experimental-parser",
+      "specifier": "<3,>=2.0.11"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "dbt-extractor",
+      "specifier": "<=0.6,>=0.5.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "dbt-protos",
+      "specifier": "<2.0,>=1.0.514"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "jinja2",
+      "specifier": "<4,>=3.1.3"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "jsonschema",
+      "specifier": "<5.0,>=4.19.1"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "mashumaro",
+      "specifier": "<3.18,>=3.9"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "metricflow",
+      "specifier": "<1.0,>=0.213.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "networkx",
+      "specifier": "<4.0,>=2.3"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "opentelemetry-api",
+      "specifier": "<2.0,>=1.26"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "packaging",
+      "specifier": ">20.9"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "pathspec",
+      "specifier": "<1.1,>=0.9"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "protobuf",
+      "specifier": "<8.0,>=6.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "pydantic",
+      "specifier": "<3"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "python-dotenv",
+      "specifier": ">=1.2"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "pytz",
+      "specifier": ">=2015.7"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "pyyaml",
+      "specifier": ">=6.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "requests",
+      "specifier": "<3.0.0"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "snowplow-tracker",
+      "specifier": "<2.0,>=1.0.2"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "sqlparse",
+      "specifier": "<0.7.0,>=0.5.5"
+    },
+    {
+      "parent": "dbt-core",
+      "child": "typing-extensions",
+      "specifier": ">=4.4"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "certifi",
+      "specifier": ">=2026.10.23"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "click",
+      "specifier": "<9.0.0,>=8.2.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "databricks-sdk",
+      "specifier": "<0.158.0,>=0.68.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "databricks-sql-connector",
+      "specifier": "<4.9.1,>=4.2.2"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "dbt-adapters",
+      "specifier": "<1.25.0,>=1.22.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "dbt-common",
+      "specifier": "<1.39.0,>=1.37.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "dbt-core",
+      "specifier": "<1.12.8,>=1.11.2"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "dbt-spark",
+      "specifier": "<1.11.0,>=1.10.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "packaging",
+      "specifier": "<27.0,>=21.0"
+    },
+    {
+      "parent": "dbt-databricks",
+      "child": "pydantic",
+      "specifier": "<2.13.0,>=1.10.0"
+    },
+    {
+      "parent": "dbt-protos",
+      "child": "protobuf",
+      "specifier": ">=3.17.1"
+    },
+    {
+      "parent": "dbt-spark",
+      "child": "dbt-adapters",
+      "specifier": "<2.0,>=1.7"
+    },
+    {
+      "parent": "dbt-spark",
+      "child": "dbt-common",
+      "specifier": "<2.0,>=1.10"
+    },
+    {
+      "parent": "dbt-spark",
+      "child": "dbt-core",
+      "specifier": "<2.0,>=1.8.0rc1"
+    },
+    {
+      "parent": "dbt-spark",
+      "child": "sqlparams",
+      "specifier": ">=3.0.0"
+    },
+    {
+      "parent": "deepdiff",
+      "child": "orderly-set",
+      "specifier": "<6,>=5.4.1"
+    },
+    {
+      "parent": "mashumaro",
+      "child": "msgpack",
+      "specifier": ">=0.5.6"
+    },
+    {
+      "parent": "mashumaro",
+      "child": "typing-extensions",
+      "specifier": ">=4.14.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "importlib-metadata",
+      "specifier": ">=4.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "jinja2",
+      "specifier": "<3.7,>=3.1.6"
+    },
+    {
+      "parent": "metricflow",
+      "child": "jsonschema",
+      "specifier": "<5.0,>=4.17"
+    },
+    {
+      "parent": "metricflow",
+      "child": "more-itertools",
+      "specifier": "<11.0,>=10.0.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "pydantic",
+      "specifier": "<3.0,>=1.10.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "python-dateutil",
+      "specifier": "<2.10,>=2.9.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "pyyaml",
+      "specifier": "<7.0,>=6.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "rapidfuzz",
+      "specifier": "<4.0,>=3.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "referencing",
+      "specifier": ">=0.28"
+    },
+    {
+      "parent": "metricflow",
+      "child": "sqlglot",
+      "specifier": ">=20.0.0"
+    },
+    {
+      "parent": "metricflow",
+      "child": "tabulate",
+      "specifier": ">=0.8.9"
+    },
+    {
+      "parent": "metricflow",
+      "child": "typing-extensions",
+      "specifier": "<5.0,>=4.4"
+    },
+    {
+      "parent": "openpyxl",
+      "child": "et-xmlfile",
+      "specifier": ""
+    },
+    {
+      "parent": "pydantic",
+      "child": "annotated-types",
+      "specifier": ">=0.6.0"
+    },
+    {
+      "parent": "pydantic",
+      "child": "pydantic-core",
+      "specifier": "==2.41.5"
+    },
+    {
+      "parent": "pydantic",
+      "child": "typing-extensions",
+      "specifier": ">=4.14.1"
+    },
+    {
+      "parent": "pydantic",
+      "child": "typing-inspection",
+      "specifier": ">=0.4.2"
+    },
+    {
+      "parent": "pydantic-core",
+      "child": "typing-extensions",
+      "specifier": ">=4.14.1"
+    },
+    {
+      "parent": "python-slugify",
+      "child": "text-unidecode",
+      "specifier": ">=1.3"
+    },
+    {
+      "parent": "snowplow-tracker",
+      "child": "requests",
+      "specifier": "<3.0,>=2.25.1"
+    },
+    {
+      "parent": "snowplow-tracker",
+      "child": "typing-extensions",
+      "specifier": ">=3.7.4"
+    }
+  ]
+}
