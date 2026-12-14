@@ -18,7 +18,7 @@ archived tarball, not to this checkout.
 ## Clone and verify
 
 No Git on the laptop? Use **Code → Download ZIP** on the GitHub page (or
-`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.3.zip`),
+`https://github.com/Doudouba0309/dbt-wheel/archive/refs/tags/v1.13.4.zip`),
 unzip it, rename the folder to `dbt-wheelhouse`, and run the same hash check
 from that directory.
 
@@ -96,7 +96,8 @@ Then:
 | `preflight_volume.py` | checks the uploaded volume before the job |
 | `probe_runtime.py` | checks the installed environment |
 | `bootstrap_wheelhouse.py` + `wheel-manifest.json` | optional laptop downloader |
-| `deploy/setup_volume.py` | Git-folder → UC volume setup notebook |
+| `deploy/setup_volume.py` | guided Git-folder → UC volume setup notebook |
+| `deploy/verify_environment.py` | post-install environment verification notebook |
 | `deploy/copy_wheelhouse.py` | stdlib copy/verify implementation |
 | `HANDOFF.md`, `DEPLOY-GUIDE.md`, `DEPLOY-FROM-GIT.md` | full documentation |
 

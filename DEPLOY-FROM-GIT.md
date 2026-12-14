@@ -25,7 +25,7 @@ does not install anything on the cluster.
 24.04, glibc 2.39, Python 3.12.3, x86_64 and aarch64.
 
 **Repository:** <https://github.com/Doudouba0309/dbt-wheel> — branch `main`, tag
-`v1.13.3` (the tag contains this runbook and the setup notebook).
+`v1.13.4` (the tag contains this runbook and the setup notebook).
 
 ---
 
@@ -58,7 +58,7 @@ preview files over 10 MB, but the setup notebook can read them normally.
    ```
 
 3. Folder name: `dbt-wheelhouse`.
-4. Branch: `main` (or select tag `v1.13.3` if your Git folder UI offers tags).
+4. Branch: `main` (or select tag `v1.13.4` if your Git folder UI offers tags).
 5. Create the folder and wait for the clone. The repo is public, so no Git
    credentials are needed.
 
@@ -67,8 +67,9 @@ Confirm the checkout contains:
 ```text
 dbt-wheelhouse/
 ├── wheelhouse/                 # 45 .whl + SHA256SUMS
-├── deploy/setup_volume.py      # the notebook you will run
-├── deploy/copy_wheelhouse.py   # its stdlib-only implementation
+├── deploy/setup_volume.py      # guided setup notebook (run this)
+├── deploy/verify_environment.py # post-install verification notebook
+├── deploy/copy_wheelhouse.py   # stdlib copy/verify implementation
 ├── requirements.txt
 ├── manifest.json
 └── runtime-contract.json
@@ -127,7 +128,9 @@ job is using.
    repo_root   = (leave blank to auto-detect)
    ```
 
-4. **Run all.**
+4. **Run all.** The notebook is written as a guided runbook: each step has a
+   markdown explanation, a code cell, and an expected result. It will create the
+   volume if `create_volume = yes` (or print the SQL if you lack privilege).
 
 The notebook:
 
@@ -180,28 +183,9 @@ The environment installs at task start, before the dbt command.
 
 ## Step 5 — Validate the installed environment
 
-Create a notebook attached to that job environment and run:
-
-```python
-import subprocess, sys
-
-VOL = "/Volumes/<catalog>/<schema>/<volume>/dbt/1.13.1/py312"
-
-subprocess.run(
-    [sys.executable, f"{VOL}/probe_runtime.py",
-     "--contract", f"{VOL}/runtime-contract.json",
-     "--json", "/tmp/probe.json"],
-    check=True,
-)
-
-print(sys.version)
-out = subprocess.run(
-    [sys.executable, "-m", "dbt.cli.main", "--version"],
-    capture_output=True, text=True,
-)
-print(out.stdout)
-print(out.stderr)
-```
+Open `deploy/verify_environment.py`, attach it to the job environment, set the
+`volume_root` widget, and **Run all**. It executes the contract probe and
+`dbt --version` inside the environment.
 
 Expected:
 
