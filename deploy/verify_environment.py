@@ -53,18 +53,10 @@ if completed.returncode != 0:
     raise RuntimeError(f"runtime contract probe failed with exit {completed.returncode}")
 
 print("")
-print("dbt version:")
-dbt = subprocess.run(
-    [sys.executable, "-m", "dbt.cli.main", "--version"],
-    capture_output=True,
-    text=True,
-    timeout=120,
-)
-print(dbt.stdout)
-if dbt.stderr:
-    print(dbt.stderr)
-if dbt.returncode != 0:
-    raise RuntimeError(f"dbt --version failed with exit {dbt.returncode}")
+import dbt.version  # noqa: E402 - imported inside the job environment
+print(f"dbt-core: {dbt.version.__version__}")
+import dbt.adapters.databricks  # noqa: E402,F401
+print("dbt.adapters.databricks: import OK")
 
 print("")
 print("VERIFY PASS: the job environment is ready for dbt")
