@@ -140,6 +140,19 @@ print("Git checkout inventory: OK")
 # MAGIC
 # MAGIC The write test is the real permission check:
 # MAGIC `READ VOLUME` alone is not enough for this notebook.
+# MAGIC
+# MAGIC If you need to grant access, run this as a metastore/schema admin:
+# MAGIC
+# MAGIC ```sql
+# MAGIC GRANT USE CATALOG ON CATALOG <catalog> TO `<setup-user>`;
+# MAGIC GRANT USE SCHEMA  ON SCHEMA  <catalog>.<schema> TO `<setup-user>`;
+# MAGIC GRANT READ VOLUME, WRITE VOLUME ON VOLUME <catalog>.<schema>.<volume>
+# MAGIC   TO `<setup-user>`;
+# MAGIC GRANT USE CATALOG ON CATALOG <catalog> TO `<job-principal>`;
+# MAGIC GRANT USE SCHEMA  ON SCHEMA  <catalog>.<schema> TO `<job-principal>`;
+# MAGIC GRANT READ VOLUME ON VOLUME <catalog>.<schema>.<volume>
+# MAGIC   TO `<job-principal>`;
+# MAGIC ```
 
 # COMMAND ----------
 
