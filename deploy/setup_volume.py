@@ -193,6 +193,21 @@ result = deploy(repo_root, Path(volume_root), run_preflight=True)
 # COMMAND ----------
 
 # MAGIC %md
+# MAGIC ## Troubleshooting
+# MAGIC
+# MAGIC | Symptom | Fix |
+# MAGIC |---|---|
+# MAGIC | `could not find .../wheelhouse/SHA256SUMS` | Set `repo_root` to the Git folder root, e.g. `/Workspace/Users/<you>/dbt-wheelhouse`. |
+# MAGIC | `cannot write to /Volumes/...` | Grant `READ VOLUME, WRITE VOLUME` to the setup identity; confirm `USE CATALOG` and `USE SCHEMA`. |
+# MAGIC | `Could not create volume` | Run the printed `CREATE VOLUME` SQL as a metastore admin, or create it in Catalog Explorer. |
+# MAGIC | `sha256 mismatch` | The Git checkout is incomplete or was edited. Reset/pull the Git folder and rerun. |
+# MAGIC | `preflight failed` with a baseline/version message | The setup cluster is not `client.6.8`; attach the notebook to environment version 6 and rerun. |
+# MAGIC | `--find-links points at ... expected ...` | You edited `requirements-offline.txt`; delete it and rerun this notebook. |
+# MAGIC | Job environment cannot install | The job principal lacks `READ VOLUME`, or the environment does not support offline requirements files. Do not fall back to an init script. |
+
+# COMMAND ----------
+
+# MAGIC %md
 # MAGIC ## Step 5 — What to do next
 # MAGIC
 # MAGIC The volume is ready. Do not change the job environment until preflight has
@@ -223,16 +238,3 @@ print("=" * 72)
 dbutils.notebook.exit("PASS")
 
 # COMMAND ----------
-
-# MAGIC %md
-# MAGIC ## Troubleshooting
-# MAGIC
-# MAGIC | Symptom | Fix |
-# MAGIC |---|---|
-# MAGIC | `could not find .../wheelhouse/SHA256SUMS` | Set `repo_root` to the Git folder root, e.g. `/Workspace/Users/<you>/dbt-wheelhouse`. |
-# MAGIC | `cannot write to /Volumes/...` | Grant `READ VOLUME, WRITE VOLUME` to the setup identity; confirm `USE CATALOG` and `USE SCHEMA`. |
-# MAGIC | `Could not create volume` | Run the printed `CREATE VOLUME` SQL as a metastore admin, or create it in Catalog Explorer. |
-# MAGIC | `sha256 mismatch` | The Git checkout is incomplete or was edited. Reset/pull the Git folder and rerun. |
-# MAGIC | `preflight failed` with a baseline/version message | The setup cluster is not `client.6.8`; attach the notebook to environment version 6 and rerun. |
-# MAGIC | `--find-links points at ... expected ...` | You edited `requirements-offline.txt`; delete it and rerun this notebook. |
-# MAGIC | Job environment cannot install | The job principal lacks `READ VOLUME`, or the environment does not support offline requirements files. Do not fall back to an init script. |
