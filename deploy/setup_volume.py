@@ -11,7 +11,7 @@
 # MAGIC ## Before you start
 # MAGIC
 # MAGIC - [ ] This notebook was opened **from the Databricks Git folder** for
-# MAGIC       `Doudouba0309/dbt-wheel` (branch `main` or tag `v1.13.4`).
+# MAGIC       `Doudouba0309/dbt-wheel` (branch `main` or tag `v1.13.5`).
 # MAGIC - [ ] The cluster is **client.6.8 / environment version 6** (Python 3.12,
 # MAGIC       glibc 2.39). The preflight checks this.
 # MAGIC - [ ] The target volume exists, or you can create it.
@@ -63,19 +63,38 @@ dbutils.widgets.text(
 dbutils.widgets.text("repo_root", "", "Git folder root (blank = auto-detect)")
 dbutils.widgets.dropdown("create_volume", "yes", ["yes", "no"], "Create volume if missing")
 
-volume_root = dbutils.widgets.get("volume_root").strip()
-repo_widget = dbutils.widgets.get("repo_root").strip()
-create_volume = dbutils.widgets.get("create_volume").strip()
+volume_root = str(dbutils.widgets.get("volume_root")).strip()
+repo_widget = str(dbutils.widgets.get("repo_root")).strip()
+create_volume = str(dbutils.widgets.get("create_volume")).strip()
 
 if not volume_root.startswith("/Volumes/"):
     raise ValueError(f"volume_root must start with /Volumes/: {volume_root!r}")
 if "<" in volume_root or ">" in volume_root:
     raise ValueError("replace the <catalog>/<schema>/<volume> placeholders in volume_root")
 
+def current_notebook_path() -> str:
+    """Return the workspace path as a Python str.
+
+    ``dbutils.notebook.getContext().notebookPath`` can expose a Java Option
+    (``_option``) on some runtimes, which has no ``startswith``. The
+    entry_point accessor with ``.get()`` returns the real string.
+    """
+    try:
+        value = (
+            dbutils.notebook.entry_point.getDbutils().notebook()
+            .getContext().notebookPath().get()
+        )
+    except Exception:
+        value = dbutils.notebook.getContext().notebookPath
+        if hasattr(value, "get"):
+            value = value.get()
+    return str(value)
+
+
 if repo_widget:
     repo_root = Path(repo_widget)
 else:
-    notebook_path = dbutils.notebook.getContext().notebookPath
+    notebook_path = current_notebook_path()
     if not notebook_path.startswith("/"):
         notebook_path = "/" + notebook_path
     absolute = notebook_path if notebook_path.startswith("/Workspace") else "/Workspace" + notebook_path
@@ -178,8 +197,8 @@ try:
     write_test.unlink()
 except Exception as exc:  # noqa: BLE001
     raise PermissionError(
-        f"cannot write to {volume_root}. Grant READ VOLUME, WRITE VOLUME to "
-        f"{dbutils.notebook.getContext().userName} and retry. Original error: {exc}"
+        f"cannot write to {volume_root}. Grant READ VOLUME, WRITE VOLUME to the "
+        f"setup identity and retry. Original error: {exc}"
     ) from exc
 
 print(f"Volume is writable: {volume_root}")

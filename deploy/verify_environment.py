@@ -27,7 +27,7 @@ dbutils.widgets.text(
     "UC volume root",
 )
 
-volume_root = Path(dbutils.widgets.get("volume_root").strip())
+volume_root = Path(str(dbutils.widgets.get("volume_root")).strip())
 if not str(volume_root).startswith("/Volumes/"):
     raise ValueError(f"volume_root must start with /Volumes/: {volume_root}")
 if "<" in str(volume_root) or ">" in str(volume_root):
